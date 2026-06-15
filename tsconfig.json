@@ -1,0 +1,45 @@
+{
+  "compilerOptions": {
+    /* Language & module */
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "useDefineForClassFields": true,
+
+    /* Interop */
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+
+    /* Type roots — chrome.* (ambient) + browser.* (polyfill) + node for config files.
+       Vite client types (import.meta.env, ?inline, ?raw) come via src/vite-env.d.ts. */
+    "types": ["chrome", "webextension-polyfill", "node"],
+
+    /* Strictness */
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* Emit — Vite/Vitest handle transpilation; tsc is type-check only. */
+    "noEmit": true,
+    "skipLibCheck": true,
+    "verbatimModuleSyntax": false
+  },
+  "include": [
+    "src",
+    "tests",
+    "scripts",
+    "vite.config.ts",
+    "vitest.config.ts",
+    "manifest.config.ts",
+    "eslint.config.js",
+    "prettier.config.js"
+  ],
+  "exclude": ["node_modules", "dist", "dist-chrome", "dist-firefox"]
+}

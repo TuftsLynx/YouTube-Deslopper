@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouTube Deslopper — Settings</title>
+    <link rel="stylesheet" href="./options.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>YouTube Deslopper</h1>
+      <p class="muted">
+        Flags AI-generated videos and content-mill channels on YouTube using only on-device signals.
+        Nothing leaves your browser.
+      </p>
+
+      <section class="card">
+        <h2>General</h2>
+        <label class="row"
+          ><span>Enable detection</span><input type="checkbox" id="enabled"
+        /></label>
+        <label class="row"
+          ><span>Show prominent in-page warnings</span><input type="checkbox" id="showWarning"
+        /></label>
+        <label class="row"
+          ><span>Show subtle badges</span><input type="checkbox" id="showBadge"
+        /></label>
+        <label class="row">
+          <span>
+            Enable network signals
+            <small class="muted block"
+              >Allows extra requests (e.g. upload cadence). Off by default.</small
+            >
+          </span>
+          <input type="checkbox" id="enableNetworkSignals" />
+        </label>
+      </section>
+
+      <section class="card">
+        <h2>Sensitivity thresholds</h2>
+        <p class="muted small">
+          A score must reach the badge threshold to show anything, and the warning threshold for a
+          prominent alert. Lower = more sensitive.
+        </p>
+        <div id="thresholds"></div>
+      </section>
+
+      <section class="card">
+        <h2>Signals</h2>
+        <p class="muted small">Toggle individual detection signals.</p>
+        <div id="signals"></div>
+      </section>
+
+      <section class="card">
+        <h2>Trusted channels (allowlist)</h2>
+        <p class="muted small">These channels are never flagged.</p>
+        <ul id="allowlist" class="list"></ul>
+        <div class="add-row">
+          <input type="text" id="allow-input" placeholder="@handle or UC… channel id" />
+          <button id="allow-add" class="btn">Add</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Flagged channels (blocklist)</h2>
+        <p class="muted small">These channels are always flagged.</p>
+        <ul id="blocklist" class="list"></ul>
+        <div class="add-row">
+          <input type="text" id="block-input" placeholder="@handle or UC… channel id" />
+          <button id="block-add" class="btn">Add</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Bundled lists</h2>
+        <p class="muted small" id="list-info"></p>
+      </section>
+
+      <section class="card">
+        <h2>About &amp; privacy</h2>
+        <p class="muted small">
+          All detection runs locally in your browser. The extension makes no analytics or telemetry
+          calls. Signals are advisory and can be wrong — use the allowlist to correct false
+          positives. Not affiliated with or endorsed by YouTube.
+        </p>
+        <button id="reset" class="btn btn-danger">Reset all settings to defaults</button>
+      </section>
+    </main>
+    <script type="module" src="./options.ts"></script>
+  </body>
+</html>

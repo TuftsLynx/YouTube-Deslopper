@@ -1,0 +1,127 @@
+/*
+ * Overlay styles. Injected into a Shadow DOM (see overlay.ts) so YouTube's page
+ * styles can't bleed in and ours can't leak out. All selectors are scoped to :host.
+ */
+
+:host {
+  all: initial;
+  font-family: 'Roboto', 'Segoe UI', system-ui, sans-serif;
+}
+
+.deslop-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 8px 0 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--deslop-border, #e0a800);
+  background: var(--deslop-bg, #2b2300);
+  color: var(--deslop-fg, #fff);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.deslop-card[data-level='warn'] {
+  --deslop-border: #d93025;
+  --deslop-bg: #2a0f0d;
+}
+
+.deslop-card[data-level='badge'] {
+  --deslop-border: #f9ab00;
+  --deslop-bg: #2b2300;
+}
+
+.deslop-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.deslop-icon {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.deslop-badges {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.deslop-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.deslop-pill[data-conf='high'] {
+  background: rgba(217, 48, 37, 0.25);
+}
+
+.deslop-reasons {
+  margin: 0;
+  padding-left: 18px;
+  display: none;
+}
+
+.deslop-card.is-open .deslop-reasons {
+  display: block;
+}
+
+.deslop-reasons li {
+  margin: 2px 0;
+}
+
+.deslop-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.deslop-btn {
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: transparent;
+  color: inherit;
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.deslop-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.deslop-disclaimer {
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+/* Tiny corner badge variant used when only a subtle indicator is wanted. */
+.deslop-corner {
+  position: fixed;
+  z-index: 2147483646;
+  bottom: 16px;
+  right: 16px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  background: #f9ab00;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+
+.deslop-corner[data-level='warn'] {
+  background: #d93025;
+}

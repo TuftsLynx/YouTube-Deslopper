@@ -1,0 +1,7 @@
+{
+  "$schema": "./channel-list.schema.json",
+  "version": "2026.06.15",
+  "source": "community-curated; see CONTRIBUTING.md for the review process",
+  "axis": "ai",
+  "channels": []
+}

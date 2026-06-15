@@ -1,0 +1,42 @@
+name: False positive report
+description: A video or channel was flagged incorrectly (or a known list entry is wrong).
+title: '[false-positive]: '
+labels: ['false-positive']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping us reduce mislabeling. Flagging creators incorrectly is a
+        real harm we take seriously. You can always **Trust this channel** locally to
+        suppress it immediately while we review.
+  - type: input
+    id: video-url
+    attributes:
+      label: Video URL
+      placeholder: https://www.youtube.com/watch?v=...
+    validations:
+      required: true
+  - type: input
+    id: channel
+    attributes:
+      label: Channel (name, @handle, or UC… id)
+    validations:
+      required: true
+  - type: textarea
+    id: shown
+    attributes:
+      label: What did the extension show?
+      description: Which axis (AI / mill), the score, and the listed reasons ("Why?").
+    validations:
+      required: true
+  - type: textarea
+    id: why-wrong
+    attributes:
+      label: Why is this incorrect?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Extension version & browser
+      placeholder: e.g. 0.1.0 on Firefox 128

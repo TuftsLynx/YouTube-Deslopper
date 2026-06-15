@@ -1,0 +1,10 @@
+# Normalize line endings so Windows checkouts don't break `prettier --check` in CI.
+* text=auto eol=lf
+
+# Treat these as binary.
+*.png binary
+*.jpg binary
+*.ico binary
+*.zip binary
+*.xpi binary
+*.crx binary

@@ -1,0 +1,11 @@
+dist
+dist-chrome
+dist-firefox
+web-ext-artifacts
+coverage
+node_modules
+public/icons/*.png
+*.zip
+package-lock.json
+pnpm-lock.yaml
+yarn.lock

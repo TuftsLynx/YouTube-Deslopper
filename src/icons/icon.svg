@@ -1,0 +1,7 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="YouTube Deslopper">
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#d93025" />
+  <!-- play triangle -->
+  <path d="M52 42 L52 86 L88 64 Z" fill="#ffffff" />
+  <!-- "no slop" slash -->
+  <rect x="20" y="58" width="88" height="12" rx="6" transform="rotate(-45 64 64)" fill="#ffffff" opacity="0.92" />
+</svg>

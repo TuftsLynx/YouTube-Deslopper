@@ -1,0 +1,34 @@
+name: Bug report
+description: Something is broken (crash, missing overlay, detection not running, etc.).
+title: '[bug]: '
+labels: ['bug']
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open this video: ...
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Browser, OS, and extension version
+      placeholder: e.g. Chrome 126 on Windows 11, v0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: console
+    attributes:
+      label: Console errors (if any)
+      description: Open DevTools console on the YouTube tab and paste any errors.
+      render: shell

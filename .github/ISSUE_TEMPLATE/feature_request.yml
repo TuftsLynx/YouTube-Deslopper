@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest a new detection signal, setting, or improvement.
+title: '[feature]: '
+labels: ['enhancement']
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: If it's a new detection signal, what data would it use and why is it reliable client-side?
+    validations:
+      required: true
+  - type: textarea
+    id: fp-risk
+    attributes:
+      label: False-positive risk
+      description: Could this unfairly flag legitimate creators? How would we mitigate that?

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouTube Deslopper</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="title">YouTube Deslopper</h1>
+      <label class="switch" title="Enable detection">
+        <input type="checkbox" id="enabled" />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <section id="status" class="card status" aria-live="polite">
+      <p class="muted">Open a YouTube video to see detection results.</p>
+    </section>
+
+    <section class="card toggles">
+      <label class="row">
+        <span>Show in-page warnings</span>
+        <input type="checkbox" id="showWarning" />
+      </label>
+      <label class="row">
+        <span>Show subtle badges</span>
+        <input type="checkbox" id="showBadge" />
+      </label>
+    </section>
+
+    <section id="channel-actions" class="card hidden">
+      <div class="muted small" id="channel-name"></div>
+      <div class="btn-row">
+        <button id="allow" class="btn">Trust channel</button>
+        <button id="block" class="btn btn-danger">Flag channel</button>
+        <button id="clear" class="btn btn-ghost hidden">Clear override</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <button id="open-options" class="link">Settings</button>
+      <span class="muted small">Runs locally · no tracking</span>
+    </footer>
+
+    <script type="module" src="./popup.ts"></script>
+  </body>
+</html>
